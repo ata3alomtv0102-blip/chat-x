@@ -1,0 +1,223 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Cairo',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#170027,#3b0066,#6A00FF);
+    min-height:100vh;
+    overflow:hidden;
+    color:white;
+}
+
+/* الخلفية */
+.background{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:radial-gradient(circle,#7B2CBF,#3C096C,#10002B);
+    z-index:-1;
+}
+
+/* NAV */
+nav{
+    width:90%;
+    margin:auto;
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo h1{
+    font-size:38px;
+    font-weight:900;
+}
+
+.logo span{
+    color:#c77dff;
+}
+
+.menu{
+    display:flex;
+    gap:35px;
+}
+
+.menu a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    color:#d9b3ff;
+}
+
+/* زر + الاسم تحتو */
+.buttons{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.login{
+    padding:12px 28px;
+    border:none;
+    border-radius:30px;
+    background:#7B2CBF;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login:hover{
+    transform:scale(1.05);
+    background:#9D4EDD;
+}
+
+/* اسم المطور */
+.developer-name{
+    margin-top:6px; /* نصف سم تقريباً */
+    color:#d9b3ff;
+    font-size:13px;
+    font-weight:300;
+}
+
+/* HERO */
+.hero{
+    height:calc(100vh - 80px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.glass{
+    width:650px;
+    padding:70px;
+    border-radius:30px;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,.15);
+    text-align:center;
+    box-shadow:0 15px 45px rgba(0,0,0,.35);
+}
+
+.title{
+    font-size:80px;
+    font-weight:900;
+    margin-bottom:40px;
+}
+
+.title span{
+    color:#d9b3ff;
+}
+
+.start{
+    padding:18px 55px;
+    border:none;
+    border-radius:40px;
+    background:#7B2CBF;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.start:hover{
+    background:#9D4EDD;
+    transform:translateY(-5px);
+    box-shadow:0 0 30px #9D4EDD;
+}
+
+/* نسيت كلمة السر */
+.forgot-password{
+    margin-top:22px;
+}
+
+.forgot-password a{
+    color:#d9b3ff;
+    text-decoration:none;
+    font-size:17px;
+}
+
+.forgot-password a:hover{
+    color:white;
+    text-decoration:underline;
+}
+
+/* LOGIN BOX */
+.login-box{
+    width:450px;
+    margin:120px auto;
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(20px);
+    padding:50px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 15px 40px rgba(0,0,0,.4);
+}
+
+.login-box h2{
+    font-size:35px;
+    margin-bottom:35px;
+}
+
+.login-box input{
+    width:100%;
+    padding:18px;
+    margin-bottom:20px;
+    border:none;
+    border-radius:15px;
+    background:#7B2CBF;
+    color:white;
+    font-size:18px;
+}
+
+.login-box input::placeholder{
+    color:#e6d9ff;
+}
+
+.login-box button{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:15px;
+    background:#9D4EDD;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.login-box button:hover{
+    background:#c77dff;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+        padding-top:20px;
+        height:auto;
+    }
+
+    .menu{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .glass{
+        width:92%;
+        padding:40px;
+    }
+
+    .title{
+        font-size:55px;
+    }
+}
